@@ -64,9 +64,3 @@ Multiple GSMs in one cell are separated by `; `. A GSM is a **GEO sample accessi
 - [COTC030 IL-15 study](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2025.1672790/full) — PBMC scRNA-seq publication evidence
 
 See [data dictionary](docs/DATA_DICTIONARY.md) and [publication checklist](docs/PUBLICATION_CHECKLIST.md).
-
-## Release and reuse
-
-Prepared as a GitHub-ready export of the uploaded workbook's two worksheets, without altering their outcome/availability values. Before making a **public** GitHub repository, verify the original data-source redistribution terms and organizational approval. No independent license for third-party source data is claimed by this repository.
-
-The data describe canine research specimens and exclude owner-level identifying fields in these two exported sheets.
